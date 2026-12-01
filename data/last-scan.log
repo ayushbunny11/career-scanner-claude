@@ -1,24 +1,24 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[13:00:03] scan: 25/148 sources done
-[13:00:03] scan: 50/148 sources done
-[13:00:05] scan: 75/148 sources done
-[13:00:06] scan: 100/148 sources done
-[13:00:08] scan: 125/148 sources done
-[13:00:54] scan: 148/148 sources done
+[20:31:49] scan: 25/148 sources done
+[20:31:50] scan: 50/148 sources done
+[20:31:51] scan: 75/148 sources done
+[20:31:52] scan: 100/148 sources done
+[20:31:52] scan: 125/148 sources done
+[20:32:32] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2026-11-30
+Portal Scan — 2026-12-01
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      23678
-Filtered by title:     20244 removed
-Filtered by location:  3349 removed
-Filtered by age:       76 removed
+Total jobs found:      23383
+Filtered by title:     19968 removed
+Filtered by location:  3328 removed
+Filtered by age:       72 removed
 Filtered by posted date: 0 removed
 Duplicates:            9 skipped
-New offers added:      0
+New offers added:      6
 Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
   • LivePerson (websearch) — site:liveperson.com/careers OR "liveperson" "Solutions" OR "AI" site:job-boards.greenhouse.io
@@ -50,6 +50,16 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
 
 Network errors (1):
   ✗ DeepSeek: fetch failed
+
+New offers:
+  + IN-sarvam | Agent Solutions Lead | Bengaluru · India
+  + IN-databricks | Sr. Solutions Engineer | Bengaluru, India
+  + IN-togetherai | Senior Software Engineer - AI Compute, Together Cloud | India
+  + n8n | Senior Solutions Engineer | East Coast/Central - Remote | Boston, Massachusetts, United States · Boston · Pennsylvania, United States · United States · Florida, United States · New York, United States · Massachusetts, United States · Virginia, United States · Illinois, United States · Georgia, United States · Colorado, United States · New Jersey, United States · North Carolina, United States · Remote
+  + n8n | Senior Solutions Engineer | West Coast - Remote | California, United States · Washington, United States · United States · Texas, United States · Remote
+  + Hotjar | Senior Solution Consultant - US (remote) | Los Angeles, California
+
+Results saved to /home/runner/work/career-scanner-claude/career-scanner-claude/data/pipeline.md and /home/runner/work/career-scanner-claude/career-scanner-claude/data/scan-history.tsv
 
 → Run /career-ops pipeline to evaluate new offers.
 → Share results and get help: https://discord.gg/8pRpHETxa4

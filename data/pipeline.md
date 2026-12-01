@@ -110,4 +110,11 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/atlan/dbb8cec5-f9b8-46af-bbbe-9638c5646638 | IN-atlan | AI Native Builder - Frontend | India · Remote | posted: 2026-11-26
 
+- [ ] https://jobs.ashbyhq.com/sarvam/de6cc1ef-2adb-4629-b100-1a78cdf4e6ea | IN-sarvam | Agent Solutions Lead | Bengaluru · India | posted: 2026-12-01
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8885067002 | IN-databricks | Sr. Solutions Engineer | Bengaluru, India | posted: 2026-12-01
+- [ ] https://job-boards.greenhouse.io/togetherai/jobs/5309323007 | IN-togetherai | Senior Software Engineer - AI Compute, Together Cloud | India | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/n8n/53da0231-00c9-4aae-80e3-16d3a93c3381 | n8n | Senior Solutions Engineer / East Coast/Central - Remote | Boston, Massachusetts, United States · Boston · Pennsylvania, United States · United States · Florida, United States · New York, United States · Massachusetts, United States · Virginia, United States · Illinois, United States · Georgia, United States · Colorado, United States · New Jersey, United States · North Carolina, United States · Remote | 275000-295000 USD | posted: 2026-12-01
+- [ ] https://jobs.ashbyhq.com/n8n/124a2198-cd7f-4df8-8a55-b648a8601d85 | n8n | Senior Solutions Engineer / West Coast - Remote | California, United States · Washington, United States · United States · Texas, United States · Remote | 275000-295000 USD | posted: 2026-12-01
+- [ ] https://jobs.lever.co/contentsquare/c830e91d-ac91-404b-970d-c1625801adca | Hotjar | Senior Solution Consultant - US (remote) | Los Angeles, California | posted: 2026-12-01
+
 ## Processed
