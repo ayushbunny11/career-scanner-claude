@@ -1,24 +1,24 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[20:31:49] scan: 25/148 sources done
-[20:31:50] scan: 50/148 sources done
-[20:31:51] scan: 75/148 sources done
-[20:31:52] scan: 100/148 sources done
-[20:31:52] scan: 125/148 sources done
-[20:32:32] scan: 148/148 sources done
+[01:41:29] scan: 25/148 sources done
+[01:41:30] scan: 50/148 sources done
+[01:41:31] scan: 75/148 sources done
+[01:41:32] scan: 100/148 sources done
+[01:41:33] scan: 125/148 sources done
+[01:42:22] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2026-12-01
+Portal Scan — 2026-12-03
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      23383
-Filtered by title:     19968 removed
-Filtered by location:  3328 removed
-Filtered by age:       72 removed
+Total jobs found:      23423
+Filtered by title:     20028 removed
+Filtered by location:  3311 removed
+Filtered by age:       71 removed
 Filtered by posted date: 0 removed
-Duplicates:            9 skipped
-New offers added:      6
+Duplicates:            12 skipped
+New offers added:      1
 Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
   • LivePerson (websearch) — site:liveperson.com/careers OR "liveperson" "Solutions" OR "AI" site:job-boards.greenhouse.io
@@ -43,21 +43,13 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • Zep AI (websearch) — "Zep" "Forward Deployed" OR "Developer Relations" OR "Founding" site:workatastartup.com OR site:getzep.com
   • Maxim AI (websearch) — "Maxim AI" OR "getmaxim" careers "engineer" OR "product"
 
-🚨 FIX NEEDED: 2 target(s) have been unreachable for 3+ runs:
-   Parloa, Mistral AI
+🚨 FIX NEEDED: 3 target(s) have been unreachable for 3+ runs:
+   Parloa, Mistral AI, DeepSeek
    Run: node verify-portals.mjs to check if the ATS migrated, or update their board slugs.
-🟡 6 target(s) live but empty: GetYourGuide, Qonto, Lakera, Bolt, Toggl, Doist
-
-Network errors (1):
-  ✗ DeepSeek: fetch failed
+🟡 7 target(s) live but empty: Glacis AI, GetYourGuide, Lakera, Qonto, Bolt, Toggl, Doist
 
 New offers:
-  + IN-sarvam | Agent Solutions Lead | Bengaluru · India
-  + IN-databricks | Sr. Solutions Engineer | Bengaluru, India
-  + IN-togetherai | Senior Software Engineer - AI Compute, Together Cloud | India
-  + n8n | Senior Solutions Engineer | East Coast/Central - Remote | Boston, Massachusetts, United States · Boston · Pennsylvania, United States · United States · Florida, United States · New York, United States · Massachusetts, United States · Virginia, United States · Illinois, United States · Georgia, United States · Colorado, United States · New Jersey, United States · North Carolina, United States · Remote
-  + n8n | Senior Solutions Engineer | West Coast - Remote | California, United States · Washington, United States · United States · Texas, United States · Remote
-  + Hotjar | Senior Solution Consultant - US (remote) | Los Angeles, California
+  + IN-sarvam | SDE3 - AI & Application Security  | Bengaluru · India
 
 Results saved to /home/runner/work/career-scanner-claude/career-scanner-claude/data/pipeline.md and /home/runner/work/career-scanner-claude/career-scanner-claude/data/scan-history.tsv
 

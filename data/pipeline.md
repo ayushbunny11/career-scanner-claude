@@ -117,4 +117,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/n8n/124a2198-cd7f-4df8-8a55-b648a8601d85 | n8n | Senior Solutions Engineer / West Coast - Remote | California, United States · Washington, United States · United States · Texas, United States · Remote | 275000-295000 USD | posted: 2026-12-01
 - [ ] https://jobs.lever.co/contentsquare/c830e91d-ac91-404b-970d-c1625801adca | Hotjar | Senior Solution Consultant - US (remote) | Los Angeles, California | posted: 2026-12-01
 
+- [ ] https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91 | IN-sarvam | SDE3 - AI & Application Security | Bengaluru · India | posted: 2026-12-02
+
 ## Processed
