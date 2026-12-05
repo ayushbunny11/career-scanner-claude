@@ -122,4 +122,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://jobs.ashbyhq.com/sarvam/d2d593e6-be5a-4431-b1fa-86f18d1c7edf | IN-sarvam | Deployment Engineer | Bengaluru · India · Delhi | posted: 2026-12-03
 - [ ] https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a | IN-openai | Applied AI Engineer | Delhi, India · Delhi · Mumbai, India · Mumbai · India · Bangalore - Remote · Bangalore | posted: 2026-12-03
 
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8972004002 | IN-databricks | Senior Solutions Engineer | Delhi, India | posted: 2026-12-04
+
 ## Processed
