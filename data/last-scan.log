@@ -1,23 +1,24 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[13:58:23] scan: 25/148 sources done
-[13:58:24] scan: 50/148 sources done
-[13:58:25] scan: 75/148 sources done
-[13:58:26] scan: 100/148 sources done
-[13:58:27] scan: 125/148 sources done
-[13:59:13] scan: 148/148 sources done
+[15:59:38] scan: 25/148 sources done
+[15:59:38] scan: 50/148 sources done
+[15:59:39] scan: 75/148 sources done
+[15:59:40] scan: 100/148 sources done
+[15:59:40] scan: 125/148 sources done
+⚠️  greenhouse: IN-stripe /offices enrichment failed — This operation was aborted (keeping work-model-only locations)
+[16:00:32] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2026-12-08
+Portal Scan — 2026-12-09
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      23236
-Filtered by title:     19893 removed
-Filtered by location:  3259 removed
-Filtered by age:       68 removed
+Total jobs found:      23021
+Filtered by title:     19690 removed
+Filtered by location:  3250 removed
+Filtered by age:       67 removed
 Filtered by posted date: 0 removed
-Duplicates:            16 skipped
+Duplicates:            14 skipped
 New offers added:      0
 Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
@@ -48,10 +49,7 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
    Run: node verify-portals.mjs to check if the ATS migrated, or update their board slugs.
 
 ⚠️  2 target(s) unreachable (slug?): IN-cribl, Safari AI — run: node verify-portals.mjs
-🟡 6 target(s) live but empty: Glacis AI, Qonto, Lakera, Bolt, Toggl, Doist
-
-Network errors (1):
-  ✗ DeepSeek: fetch failed
+🟡 7 target(s) live but empty: Glacis AI, Qonto, Lakera, Spotify, Bolt, Toggl, Doist
 
 → Run /career-ops pipeline to evaluate new offers.
 → Share results and get help: https://discord.gg/8pRpHETxa4
