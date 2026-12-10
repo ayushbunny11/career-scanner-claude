@@ -1,25 +1,24 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[15:59:38] scan: 25/148 sources done
-[15:59:38] scan: 50/148 sources done
-[15:59:39] scan: 75/148 sources done
-[15:59:40] scan: 100/148 sources done
-[15:59:40] scan: 125/148 sources done
-⚠️  greenhouse: IN-stripe /offices enrichment failed — This operation was aborted (keeping work-model-only locations)
-[16:00:32] scan: 148/148 sources done
+[17:47:14] scan: 25/148 sources done
+[17:47:15] scan: 50/148 sources done
+[17:47:16] scan: 75/148 sources done
+[17:47:17] scan: 100/148 sources done
+[17:47:18] scan: 125/148 sources done
+[17:48:04] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2026-12-09
+Portal Scan — 2026-12-10
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      23021
-Filtered by title:     19690 removed
-Filtered by location:  3250 removed
-Filtered by age:       67 removed
+Total jobs found:      23113
+Filtered by title:     19758 removed
+Filtered by location:  3273 removed
+Filtered by age:       68 removed
 Filtered by posted date: 0 removed
-Duplicates:            14 skipped
-New offers added:      0
+Duplicates:            13 skipped
+New offers added:      1
 Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
   • LivePerson (websearch) — site:liveperson.com/careers OR "liveperson" "Solutions" OR "AI" site:job-boards.greenhouse.io
@@ -44,12 +43,15 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • Zep AI (websearch) — "Zep" "Forward Deployed" OR "Developer Relations" OR "Founding" site:workatastartup.com OR site:getzep.com
   • Maxim AI (websearch) — "Maxim AI" OR "getmaxim" careers "engineer" OR "product"
 
-🚨 FIX NEEDED: 3 target(s) have been unreachable for 3+ runs:
-   Parloa, Mistral AI, GetYourGuide
+🚨 FIX NEEDED: 5 target(s) have been unreachable for 3+ runs:
+   IN-cribl, Parloa, Safari AI, Mistral AI, GetYourGuide
    Run: node verify-portals.mjs to check if the ATS migrated, or update their board slugs.
+🟡 7 target(s) live but empty: Glacis AI, Lakera, Qonto, Bolt, Spotify, Toggl, Doist
 
-⚠️  2 target(s) unreachable (slug?): IN-cribl, Safari AI — run: node verify-portals.mjs
-🟡 7 target(s) live but empty: Glacis AI, Qonto, Lakera, Spotify, Bolt, Toggl, Doist
+New offers:
+  + Allianz | AI Generalist_2881 | Pune, Maharashtra, India
+
+Results saved to /home/runner/work/career-scanner-claude/career-scanner-claude/data/pipeline.md and /home/runner/work/career-scanner-claude/career-scanner-claude/data/scan-history.tsv
 
 → Run /career-ops pipeline to evaluate new offers.
 → Share results and get help: https://discord.gg/8pRpHETxa4

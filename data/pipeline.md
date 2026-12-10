@@ -124,4 +124,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8972004002 | IN-databricks | Senior Solutions Engineer | Delhi, India | posted: 2026-12-04
 
+- [ ] https://careers.allianz.com/global/en/job/107133/AI-Generalist-2881 | Allianz | AI Generalist_2881 | Pune, Maharashtra, India | posted: 2026-12-10
+
 ## Processed
