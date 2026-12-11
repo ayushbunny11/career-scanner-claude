@@ -126,4 +126,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://careers.allianz.com/global/en/job/107133/AI-Generalist-2881 | Allianz | AI Generalist_2881 | Pune, Maharashtra, India | posted: 2026-12-10
 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507935008 | Anthropic | Applied AI Architect, Cybersecurity | Bangalore, India | posted: 2026-12-11
+
 ## Processed

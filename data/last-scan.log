@@ -1,23 +1,24 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[17:47:14] scan: 25/148 sources done
-[17:47:15] scan: 50/148 sources done
-[17:47:16] scan: 75/148 sources done
-[17:47:17] scan: 100/148 sources done
-[17:47:18] scan: 125/148 sources done
-[17:48:04] scan: 148/148 sources done
+[19:03:47] scan: 25/148 sources done
+[19:03:47] scan: 50/148 sources done
+[19:03:48] scan: 75/148 sources done
+[19:03:49] scan: 100/148 sources done
+[19:03:50] scan: 125/148 sources done
+  ⚠ feishu-jobs: keyword "AI" page 4 failed (This operation was aborted) — keeping the 294 jobs collected so far
+[19:04:09] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2026-12-10
+Portal Scan — 2026-12-11
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      23113
-Filtered by title:     19758 removed
-Filtered by location:  3273 removed
-Filtered by age:       68 removed
+Total jobs found:      18103
+Filtered by title:     16485 removed
+Filtered by location:  1532 removed
+Filtered by age:       69 removed
 Filtered by posted date: 0 removed
-Duplicates:            13 skipped
+Duplicates:            16 skipped
 New offers added:      1
 Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
@@ -44,12 +45,15 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • Maxim AI (websearch) — "Maxim AI" OR "getmaxim" careers "engineer" OR "product"
 
 🚨 FIX NEEDED: 5 target(s) have been unreachable for 3+ runs:
-   IN-cribl, Parloa, Safari AI, Mistral AI, GetYourGuide
+   IN-cribl, Parloa, Mistral AI, Safari AI, GetYourGuide
    Run: node verify-portals.mjs to check if the ATS migrated, or update their board slugs.
-🟡 7 target(s) live but empty: Glacis AI, Lakera, Qonto, Bolt, Spotify, Toggl, Doist
+🟡 7 target(s) live but empty: Glacis AI, Qonto, Lakera, Spotify, Bolt, Toggl, Doist
+
+Network errors (1):
+  ✗ DeepSeek: fetch failed
 
 New offers:
-  + Allianz | AI Generalist_2881 | Pune, Maharashtra, India
+  + Anthropic | Applied AI Architect, Cybersecurity | Bangalore, India
 
 Results saved to /home/runner/work/career-scanner-claude/career-scanner-claude/data/pipeline.md and /home/runner/work/career-scanner-claude/career-scanner-claude/data/scan-history.tsv
 
