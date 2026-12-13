@@ -1,21 +1,22 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[17:46:48] scan: 25/148 sources done
-[17:46:49] scan: 50/148 sources done
-[17:46:50] scan: 75/148 sources done
-[17:46:51] scan: 100/148 sources done
-[17:46:51] scan: 125/148 sources done
-[17:47:39] scan: 148/148 sources done
+[17:04:39] scan: 25/148 sources done
+[17:04:40] scan: 50/148 sources done
+[17:04:40] scan: 75/148 sources done
+[17:04:41] scan: 100/148 sources done
+[17:04:43] scan: 125/148 sources done
+⚠️  greenhouse: IN-stripe /offices enrichment failed — This operation was aborted (keeping work-model-only locations)
+[17:05:35] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2026-12-12
+Portal Scan — 2026-12-13
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      23106
-Filtered by title:     19804 removed
-Filtered by location:  3219 removed
-Filtered by age:       66 removed
+Total jobs found:      23298
+Filtered by title:     19931 removed
+Filtered by location:  3283 removed
+Filtered by age:       67 removed
 Filtered by posted date: 0 removed
 Duplicates:            17 skipped
 New offers added:      0
@@ -43,13 +44,10 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • Zep AI (websearch) — "Zep" "Forward Deployed" OR "Developer Relations" OR "Founding" site:workatastartup.com OR site:getzep.com
   • Maxim AI (websearch) — "Maxim AI" OR "getmaxim" careers "engineer" OR "product"
 
-🚨 FIX NEEDED: 5 target(s) have been unreachable for 3+ runs:
-   IN-cribl, Parloa, Mistral AI, Safari AI, GetYourGuide
+🚨 FIX NEEDED: 6 target(s) have been unreachable for 3+ runs:
+   IN-cribl, Parloa, Mistral AI, Safari AI, GetYourGuide, DeepSeek
    Run: node verify-portals.mjs to check if the ATS migrated, or update their board slugs.
-🟡 7 target(s) live but empty: Glacis AI, Qonto, Lakera, Bolt, Spotify, Toggl, Doist
-
-Network errors (1):
-  ✗ DeepSeek: fetch failed
+🟡 7 target(s) live but empty: Glacis AI, Qonto, Lakera, Spotify, Bolt, Toggl, Doist
 
 → Run /career-ops pipeline to evaluate new offers.
 → Share results and get help: https://discord.gg/8pRpHETxa4
