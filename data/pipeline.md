@@ -128,4 +128,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507935008 | Anthropic | Applied AI Architect, Cybersecurity | Bangalore, India | posted: 2026-12-11
 
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002 | IN-databricks | AI Engineer, AI FDE | Bengaluru, India | posted: 2026-12-11
+
 ## Processed
