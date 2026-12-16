@@ -130,4 +130,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002 | IN-databricks | AI Engineer, AI FDE | Bengaluru, India | posted: 2026-12-11
 
+- [ ] https://jobs.ashbyhq.com/snowflake/ed2af114-3dd7-4f9d-8c26-24dd4b26a754 | IN-snowflake | Lead Forward Deployed Engineer | IN-Bangalore-MSO · Bengaluru · India · IN-Pune · Pune | posted: 2026-12-16
+
 ## Processed
