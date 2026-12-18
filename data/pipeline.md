@@ -132,4 +132,6 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.ashbyhq.com/snowflake/ed2af114-3dd7-4f9d-8c26-24dd4b26a754 | IN-snowflake | Lead Forward Deployed Engineer | IN-Bangalore-MSO · Bengaluru · India · IN-Pune · Pune | posted: 2026-12-16
 
+- [ ] https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11 | IN-paytm | Product Management - AI Product | Noida, Uttar Pradesh; Bangalore, Karnataka | posted: 2026-12-18
+
 ## Processed

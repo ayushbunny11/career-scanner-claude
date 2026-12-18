@@ -1,25 +1,25 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[09:19:42] scan: 25/148 sources done
-[09:19:43] scan: 50/148 sources done
-[09:19:44] scan: 75/148 sources done
-[09:19:45] scan: 100/148 sources done
-[09:19:45] scan: 125/148 sources done
+[09:12:14] scan: 25/148 sources done
+[09:12:15] scan: 50/148 sources done
+[09:12:16] scan: 75/148 sources done
+[09:12:17] scan: 100/148 sources done
+[09:12:20] scan: 125/148 sources done
 ⚠️  greenhouse: IN-stripe /offices enrichment failed — This operation was aborted (keeping work-model-only locations)
-[09:20:40] scan: 148/148 sources done
+[09:13:07] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2026-12-17
+Portal Scan — 2026-12-18
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      22926
-Filtered by title:     19584 removed
-Filtered by location:  3262 removed
-Filtered by age:       69 removed
+Total jobs found:      22706
+Filtered by title:     19419 removed
+Filtered by location:  3208 removed
+Filtered by age:       71 removed
 Filtered by posted date: 0 removed
-Duplicates:            11 skipped
-New offers added:      0
+Duplicates:            7 skipped
+New offers added:      1
 Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
   • LivePerson (websearch) — site:liveperson.com/careers OR "liveperson" "Solutions" OR "AI" site:job-boards.greenhouse.io
@@ -45,11 +45,20 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • Maxim AI (websearch) — "Maxim AI" OR "getmaxim" careers "engineer" OR "product"
 
 🚨 FIX NEEDED: 5 target(s) have been unreachable for 3+ runs:
-   IN-cribl, Parloa, Mistral AI, Safari AI, GetYourGuide
+   IN-cribl, Parloa, Safari AI, GetYourGuide, Mistral AI
    Run: node verify-portals.mjs to check if the ATS migrated, or update their board slugs.
 
 ⚠️  1 target(s) unreachable (slug?): Speechmatics — run: node verify-portals.mjs
-🟡 7 target(s) live but empty: Glacis AI, Qonto, Lakera, Bolt, Spotify, Toggl, Doist
+🟡 8 target(s) live but empty: IN-coursera, Qonto, Forto, Lakera, Bolt, Spotify, Toggl, Doist
+
+Network errors (2):
+  ✗ DeepSeek: fetch failed
+  ✗ Nortal: This operation was aborted
+
+New offers:
+  + IN-paytm | Product Management - AI Product | Noida, Uttar Pradesh; Bangalore, Karnataka
+
+Results saved to /home/runner/work/career-scanner-claude/career-scanner-claude/data/pipeline.md and /home/runner/work/career-scanner-claude/career-scanner-claude/data/scan-history.tsv
 
 → Run /career-ops pipeline to evaluate new offers.
 → Share results and get help: https://discord.gg/8pRpHETxa4
