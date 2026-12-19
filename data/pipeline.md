@@ -134,4 +134,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 - [ ] https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11 | IN-paytm | Product Management - AI Product | Noida, Uttar Pradesh; Bangalore, Karnataka | posted: 2026-12-18
 
+- [ ] https://job-boards.greenhouse.io/turing/jobs/6301629004 | IN-turing | Forward Deployed Engineer | Gurugram, Haryana, India | posted: 2026-12-18
+- [ ] https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1 | IN-openai | Applied AI Delivery Lead (Spanish-Speaking) - US Remote | US - Remote · United States | 234000-335000 USD | posted: 2026-12-18
+
 ## Processed
