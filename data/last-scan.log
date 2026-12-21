@@ -1,21 +1,21 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[09:01:58] scan: 25/148 sources done
-[09:01:58] scan: 50/148 sources done
-[09:01:59] scan: 75/148 sources done
-[09:02:00] scan: 100/148 sources done
-[09:02:00] scan: 125/148 sources done
-[09:02:50] scan: 148/148 sources done
+[10:09:11] scan: 25/148 sources done
+[10:09:12] scan: 50/148 sources done
+[10:09:13] scan: 75/148 sources done
+[10:09:14] scan: 100/148 sources done
+[10:09:15] scan: 125/148 sources done
+[10:10:08] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2026-12-20
+Portal Scan — 2026-12-21
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      22561
-Filtered by title:     19278 removed
-Filtered by location:  3201 removed
-Filtered by age:       72 removed
+Total jobs found:      22652
+Filtered by title:     19339 removed
+Filtered by location:  3232 removed
+Filtered by age:       71 removed
 Filtered by posted date: 0 removed
 Duplicates:            10 skipped
 New offers added:      0
@@ -46,7 +46,7 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
 🚨 FIX NEEDED: 8 target(s) have been unreachable for 3+ runs:
    IN-cribl, Parloa, Speechmatics, Mistral AI, Safari AI, GetYourGuide, DeepSeek, Nortal
    Run: node verify-portals.mjs to check if the ATS migrated, or update their board slugs.
-🟡 9 target(s) live but empty: IN-coursera, Aleph Alpha, Forto, Qonto, Lakera, Bolt, Spotify, Toggl, Doist
+🟡 9 target(s) live but empty: IN-coursera, Aleph Alpha, Qonto, Lakera, Forto, Bolt, Toggl, Doist, Spotify
 
 → Run /career-ops pipeline to evaluate new offers.
 → Share results and get help: https://discord.gg/8pRpHETxa4
