@@ -137,4 +137,7 @@ Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 - [ ] https://job-boards.greenhouse.io/turing/jobs/6301629004 | IN-turing | Forward Deployed Engineer | Gurugram, Haryana, India | posted: 2026-12-18
 - [ ] https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1 | IN-openai | Applied AI Delivery Lead (Spanish-Speaking) - US Remote | US - Remote · United States | 234000-335000 USD | posted: 2026-12-18
 
+- [ ] https://job-boards.greenhouse.io/gitlab/jobs/8987961002 | IN-gitlab | Senior Software Engineer - AI Engineering: Agent Foundations | Bangalore, India | posted: 2026-12-21
+- [ ] https://jobs.ashbyhq.com/n8n/8efd42da-94f8-4623-bdde-795edec5ce86 | n8n | Deployment Strategist / Remote / Europe | Berlin, Germany · Berlin · Bosnia · Norway · Estonia · Latvia · Slovenia · Netherlands · Hungary · Kosovo · Portugal · Poland · Serbia · Germany · Austria · Finland · Montenegro · London, United Kingdom · London · United Kingdom · Albania · Lithuania · Slovakia · Ireland · Bulgaria · Denmark · Belgium · Czech Republic · Croatia · Spain · Greece | posted: 2026-12-21
+
 ## Processed
