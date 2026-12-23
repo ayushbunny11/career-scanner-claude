@@ -1,25 +1,24 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[09:52:41] scan: 25/148 sources done
-[09:52:42] scan: 50/148 sources done
-[09:52:43] scan: 75/148 sources done
-[09:52:44] scan: 100/148 sources done
-[09:52:46] scan: 125/148 sources done
-⚠️  greenhouse: IN-stripe /offices enrichment failed — This operation was aborted (keeping work-model-only locations)
-[09:53:35] scan: 148/148 sources done
+[09:37:41] scan: 25/148 sources done
+[09:37:42] scan: 50/148 sources done
+[09:37:43] scan: 75/148 sources done
+[09:37:44] scan: 100/148 sources done
+[09:37:45] scan: 125/148 sources done
+[09:38:40] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2026-12-22
+Portal Scan — 2026-12-23
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      22563
-Filtered by title:     19243 removed
-Filtered by location:  3239 removed
+Total jobs found:      22656
+Filtered by title:     19330 removed
+Filtered by location:  3245 removed
 Filtered by age:       69 removed
 Filtered by posted date: 0 removed
-Duplicates:            10 skipped
-New offers added:      2
+Duplicates:            12 skipped
+New offers added:      0
 Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
   • LivePerson (websearch) — site:liveperson.com/careers OR "liveperson" "Solutions" OR "AI" site:job-boards.greenhouse.io
@@ -47,13 +46,10 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
 🚨 FIX NEEDED: 7 target(s) have been unreachable for 3+ runs:
    IN-cribl, Parloa, Speechmatics, Mistral AI, Safari AI, GetYourGuide, Nortal
    Run: node verify-portals.mjs to check if the ATS migrated, or update their board slugs.
-🟡 9 target(s) live but empty: IN-coursera, Aleph Alpha, Qonto, Forto, Lakera, Spotify, Bolt, Toggl, Doist
+🟡 9 target(s) live but empty: IN-coursera, Aleph Alpha, Qonto, Forto, Lakera, Bolt, Toggl, Doist, Spotify
 
-New offers:
-  + IN-gitlab | Senior Software Engineer - AI Engineering: Agent Foundations | Bangalore, India
-  + n8n | Deployment Strategist | Remote | Europe | Berlin, Germany · Berlin · Bosnia · Norway · Estonia · Latvia · Slovenia · Netherlands · Hungary · Kosovo · Portugal · Poland · Serbia · Germany · Austria · Finland · Montenegro · London, United Kingdom · London · United Kingdom · Albania · Lithuania · Slovakia · Ireland · Bulgaria · Denmark · Belgium · Czech Republic · Croatia · Spain · Greece
-
-Results saved to /home/runner/work/career-scanner-claude/career-scanner-claude/data/pipeline.md and /home/runner/work/career-scanner-claude/career-scanner-claude/data/scan-history.tsv
+Network errors (1):
+  ✗ DeepSeek: fetch failed
 
 → Run /career-ops pipeline to evaluate new offers.
 → Share results and get help: https://discord.gg/8pRpHETxa4

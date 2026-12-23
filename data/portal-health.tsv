@@ -10348,3 +10348,151 @@ timestamp	company	status
 2026-12-22T09:53:35.995Z	Inngest	reachable
 2026-12-22T09:53:35.995Z	PlanetScale	reachable
 2026-12-22T09:53:35.995Z	SolidJobs IT	reachable
+2026-12-23T09:38:41.383Z	IN-databricks	reachable
+2026-12-23T09:38:41.383Z	IN-cloudflare	reachable
+2026-12-23T09:38:41.383Z	IN-elastic	reachable
+2026-12-23T09:38:41.383Z	IN-gitlab	reachable
+2026-12-23T09:38:41.383Z	IN-newrelic	reachable
+2026-12-23T09:38:41.383Z	IN-mongodb	reachable
+2026-12-23T09:38:41.383Z	IN-rubrik	reachable
+2026-12-23T09:38:41.383Z	IN-netskope	reachable
+2026-12-23T09:38:41.383Z	IN-zscaler	reachable
+2026-12-23T09:38:41.383Z	IN-stripe	reachable
+2026-12-23T09:38:41.383Z	IN-anyscale	reachable
+2026-12-23T09:38:41.383Z	IN-scaleai	reachable
+2026-12-23T09:38:41.383Z	IN-razorpaysoftwareprivatelimited	reachable
+2026-12-23T09:38:41.383Z	IN-samsara	reachable
+2026-12-23T09:38:41.383Z	IN-okta	reachable
+2026-12-23T09:38:41.383Z	IN-datadog	reachable
+2026-12-23T09:38:41.383Z	IN-cred	reachable
+2026-12-23T09:38:41.383Z	IN-meesho	reachable
+2026-12-23T09:38:41.383Z	IN-groww	reachable
+2026-12-23T09:38:41.383Z	IN-paytm	reachable
+2026-12-23T09:38:41.383Z	IN-observeai	reachable
+2026-12-23T09:38:41.383Z	IN-zeta	reachable
+2026-12-23T09:38:41.383Z	IN-sarvam	reachable
+2026-12-23T09:38:41.383Z	IN-tekion	reachable
+2026-12-23T09:38:41.383Z	IN-inmobi	reachable
+2026-12-23T09:38:41.383Z	IN-fivetran	reachable
+2026-12-23T09:38:41.383Z	IN-glance	reachable
+2026-12-23T09:38:41.383Z	IN-hackerrank	reachable
+2026-12-23T09:38:41.383Z	IN-mindtickle	reachable
+2026-12-23T09:38:41.383Z	IN-twilio	reachable
+2026-12-23T09:38:41.383Z	IN-druva	reachable
+2026-12-23T09:38:41.383Z	IN-nebius	reachable
+2026-12-23T09:38:41.383Z	IN-clickhouse	reachable
+2026-12-23T09:38:41.383Z	IN-coinbase	reachable
+2026-12-23T09:38:41.383Z	IN-singlestore	reachable
+2026-12-23T09:38:41.383Z	IN-coursera	empty
+2026-12-23T09:38:41.383Z	IN-snowflake	reachable
+2026-12-23T09:38:41.383Z	IN-openai	reachable
+2026-12-23T09:38:41.383Z	IN-cerebras	reachable
+2026-12-23T09:38:41.383Z	IN-turing	reachable
+2026-12-23T09:38:41.383Z	IN-airbnb	reachable
+2026-12-23T09:38:41.383Z	IN-sumologic	reachable
+2026-12-23T09:38:41.383Z	IN-starburst	reachable
+2026-12-23T09:38:41.383Z	IN-yugabyte	reachable
+2026-12-23T09:38:41.383Z	IN-atlan	reachable
+2026-12-23T09:38:41.383Z	IN-togetherai	reachable
+2026-12-23T09:38:41.383Z	IN-oyster	reachable
+2026-12-23T09:38:41.383Z	IN-fastly	reachable
+2026-12-23T09:38:41.383Z	IN-redis	reachable
+2026-12-23T09:38:41.383Z	IN-lambda	reachable
+2026-12-23T09:38:41.383Z	IN-vercel	reachable
+2026-12-23T09:38:41.383Z	IN-figma	reachable
+2026-12-23T09:38:41.383Z	IN-notion	reachable
+2026-12-23T09:38:41.383Z	IN-cribl	slug_gone
+2026-12-23T09:38:41.383Z	Anthropic	reachable
+2026-12-23T09:38:41.383Z	ByteDance	reachable
+2026-12-23T09:38:41.383Z	DeepSeek	network
+2026-12-23T09:38:41.383Z	PolyAI	reachable
+2026-12-23T09:38:41.383Z	Parloa	slug_gone
+2026-12-23T09:38:41.383Z	Intercom	reachable
+2026-12-23T09:38:41.383Z	Hume AI	reachable
+2026-12-23T09:38:41.383Z	ElevenLabs	reachable
+2026-12-23T09:38:41.383Z	Deepgram	reachable
+2026-12-23T09:38:41.383Z	Vapi	reachable
+2026-12-23T09:38:41.383Z	Bland AI	reachable
+2026-12-23T09:38:41.383Z	Retool	reachable
+2026-12-23T09:38:41.383Z	Gem	reachable
+2026-12-23T09:38:41.383Z	Airtable	reachable
+2026-12-23T09:38:41.383Z	Vercel	reachable
+2026-12-23T09:38:41.383Z	Temporal	reachable
+2026-12-23T09:38:41.383Z	Arize AI	reachable
+2026-12-23T09:38:41.383Z	RunPod	reachable
+2026-12-23T09:38:41.383Z	Weights & Biases (CoreWeave)	reachable
+2026-12-23T09:38:41.383Z	Glean	reachable
+2026-12-23T09:38:41.383Z	Sierra	reachable
+2026-12-23T09:38:41.383Z	Decagon	reachable
+2026-12-23T09:38:41.383Z	Speechmatics	slug_gone
+2026-12-23T09:38:41.383Z	n8n	reachable
+2026-12-23T09:38:41.383Z	Zapier	reachable
+2026-12-23T09:38:41.383Z	Boomi	reachable
+2026-12-23T09:38:41.383Z	Cohere	reachable
+2026-12-23T09:38:41.383Z	LangChain	reachable
+2026-12-23T09:38:41.383Z	Pinecone	reachable
+2026-12-23T09:38:41.383Z	Mistral AI	slug_gone
+2026-12-23T09:38:41.383Z	Palantir	reachable
+2026-12-23T09:38:41.383Z	Later	reachable
+2026-12-23T09:38:41.383Z	Safari AI	slug_gone
+2026-12-23T09:38:41.383Z	Hootsuite	reachable
+2026-12-23T09:38:41.383Z	Klue	reachable
+2026-12-23T09:38:41.383Z	Glacis AI	reachable
+2026-12-23T09:38:41.383Z	Semios	reachable
+2026-12-23T09:38:41.383Z	Ratehub	reachable
+2026-12-23T09:38:41.383Z	Attio	reachable
+2026-12-23T09:38:41.383Z	Tinybird	reachable
+2026-12-23T09:38:41.383Z	Travelperk	reachable
+2026-12-23T09:38:41.383Z	Channable	reachable
+2026-12-23T09:38:41.383Z	Shiji Group	reachable
+2026-12-23T09:38:41.383Z	Aleph Alpha	empty
+2026-12-23T09:38:41.383Z	DeepL	reachable
+2026-12-23T09:38:41.383Z	Black Forest Labs	reachable
+2026-12-23T09:38:41.383Z	Helsing	reachable
+2026-12-23T09:38:41.383Z	Celonis	reachable
+2026-12-23T09:38:41.383Z	Contentful	reachable
+2026-12-23T09:38:41.383Z	GetYourGuide	slug_gone
+2026-12-23T09:38:41.383Z	HelloFresh	reachable
+2026-12-23T09:38:41.383Z	Allianz	reachable
+2026-12-23T09:38:41.383Z	N26	reachable
+2026-12-23T09:38:41.383Z	Trade Republic	reachable
+2026-12-23T09:38:41.383Z	SumUp	reachable
+2026-12-23T09:38:41.383Z	Qonto	empty
+2026-12-23T09:38:41.383Z	Forto	empty
+2026-12-23T09:38:41.383Z	Nortal	network
+2026-12-23T09:38:41.383Z	Lakera	empty
+2026-12-23T09:38:41.383Z	Scandit	reachable
+2026-12-23T09:38:41.383Z	Cradle	reachable
+2026-12-23T09:38:41.383Z	Hugging Face	reachable
+2026-12-23T09:38:41.383Z	Photoroom	reachable
+2026-12-23T09:38:41.383Z	Pigment	reachable
+2026-12-23T09:38:41.383Z	Diabolocom	reachable
+2026-12-23T09:38:41.383Z	Wayve	reachable
+2026-12-23T09:38:41.383Z	Isomorphic Labs	reachable
+2026-12-23T09:38:41.383Z	PhysicsX	reachable
+2026-12-23T09:38:41.383Z	Stability AI	reachable
+2026-12-23T09:38:41.383Z	Synthesia	reachable
+2026-12-23T09:38:41.383Z	Faculty	reachable
+2026-12-23T09:38:41.383Z	Causaly	reachable
+2026-12-23T09:38:41.383Z	Lovable	reachable
+2026-12-23T09:38:41.383Z	Legora	reachable
+2026-12-23T09:38:41.383Z	Spotify	empty
+2026-12-23T09:38:41.383Z	Bolt	empty
+2026-12-23T09:38:41.383Z	BMW Group	reachable
+2026-12-23T09:38:41.383Z	CARIAD (Volkswagen)	reachable
+2026-12-23T09:38:41.383Z	Mollie	reachable
+2026-12-23T09:38:41.383Z	Hotjar	reachable
+2026-12-23T09:38:41.383Z	Toggl	empty
+2026-12-23T09:38:41.383Z	Doist	empty
+2026-12-23T09:38:41.383Z	Corti	reachable
+2026-12-23T09:38:41.383Z	Pleo	reachable
+2026-12-23T09:38:41.383Z	Amplemarket	reachable
+2026-12-23T09:38:41.383Z	Perplexity	reachable
+2026-12-23T09:38:41.383Z	Clay Labs	reachable
+2026-12-23T09:38:41.383Z	WorkOS	reachable
+2026-12-23T09:38:41.383Z	Supabase	reachable
+2026-12-23T09:38:41.383Z	Resend	reachable
+2026-12-23T09:38:41.383Z	Clerk	reachable
+2026-12-23T09:38:41.383Z	Inngest	reachable
+2026-12-23T09:38:41.383Z	PlanetScale	reachable
+2026-12-23T09:38:41.383Z	SolidJobs IT	reachable
