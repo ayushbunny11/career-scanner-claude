@@ -1,21 +1,21 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[09:37:41] scan: 25/148 sources done
-[09:37:42] scan: 50/148 sources done
-[09:37:43] scan: 75/148 sources done
-[09:37:44] scan: 100/148 sources done
-[09:37:45] scan: 125/148 sources done
-[09:38:40] scan: 148/148 sources done
+[09:53:33] scan: 25/148 sources done
+[09:53:34] scan: 50/148 sources done
+[09:53:35] scan: 75/148 sources done
+[09:53:36] scan: 100/148 sources done
+[09:53:36] scan: 125/148 sources done
+[09:54:31] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2026-12-23
+Portal Scan — 2026-12-24
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      22656
-Filtered by title:     19330 removed
-Filtered by location:  3245 removed
-Filtered by age:       69 removed
+Total jobs found:      22651
+Filtered by title:     19312 removed
+Filtered by location:  3259 removed
+Filtered by age:       68 removed
 Filtered by posted date: 0 removed
 Duplicates:            12 skipped
 New offers added:      0
@@ -44,9 +44,11 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • Maxim AI (websearch) — "Maxim AI" OR "getmaxim" careers "engineer" OR "product"
 
 🚨 FIX NEEDED: 7 target(s) have been unreachable for 3+ runs:
-   IN-cribl, Parloa, Speechmatics, Mistral AI, Safari AI, GetYourGuide, Nortal
+   IN-cribl, Parloa, Speechmatics, Safari AI, Mistral AI, GetYourGuide, Nortal
    Run: node verify-portals.mjs to check if the ATS migrated, or update their board slugs.
-🟡 9 target(s) live but empty: IN-coursera, Aleph Alpha, Qonto, Forto, Lakera, Bolt, Toggl, Doist, Spotify
+
+⚠️  1 target(s) unreachable (slug?): IN-coursera — run: node verify-portals.mjs
+🟡 8 target(s) live but empty: Aleph Alpha, Qonto, Forto, Lakera, Bolt, Spotify, Toggl, Doist
 
 Network errors (1):
   ✗ DeepSeek: fetch failed
