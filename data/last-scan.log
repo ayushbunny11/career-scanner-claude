@@ -1,23 +1,24 @@
 Scanning 147 companies; 1 job boards; 0 local parser; 23 skipped — no provider matched via providers
-[10:44:39] scan: 25/148 sources done
-[10:44:40] scan: 50/148 sources done
-[10:44:40] scan: 75/148 sources done
-[10:44:41] scan: 100/148 sources done
-[10:44:42] scan: 125/148 sources done
-[10:45:36] scan: 148/148 sources done
+[09:56:53] scan: 25/148 sources done
+[09:56:54] scan: 50/148 sources done
+[09:56:55] scan: 75/148 sources done
+[09:56:56] scan: 100/148 sources done
+[09:56:56] scan: 125/148 sources done
+⚠️  greenhouse: IN-stripe /offices enrichment failed — This operation was aborted (keeping work-model-only locations)
+[09:57:36] scan: 148/148 sources done
 
 ::career-ops:scan-summary::
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Portal Scan — 2027-01-01
+Portal Scan — 2027-01-02
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Companies scanned:     147
 Job boards scanned:    1
-Total jobs found:      22146
-Filtered by title:     18954 removed
-Filtered by location:  3117 removed
-Filtered by age:       71 removed
+Total jobs found:      22025
+Filtered by title:     18852 removed
+Filtered by location:  3099 removed
+Filtered by age:       73 removed
 Filtered by posted date: 0 removed
-Duplicates:            4 skipped
+Duplicates:            1 skipped
 New offers added:      0
 Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • OpenAI (websearch) — site:openai.com/careers "Solutions" OR "Forward Deployed" OR "AI Engineer"
@@ -44,9 +45,9 @@ Agent/WebSearch handoff: 22 companies not handled by zero-token providers
   • Maxim AI (websearch) — "Maxim AI" OR "getmaxim" careers "engineer" OR "product"
 
 🚨 FIX NEEDED: 9 target(s) have been unreachable for 3+ runs:
-   IN-coursera, IN-cribl, Parloa, Speechmatics, Safari AI, GetYourGuide, Mistral AI, DeepSeek, Nortal
+   IN-coursera, IN-cribl, Parloa, Speechmatics, Safari AI, Mistral AI, GetYourGuide, DeepSeek, Nortal
    Run: node verify-portals.mjs to check if the ATS migrated, or update their board slugs.
-🟡 8 target(s) live but empty: Aleph Alpha, Forto, Lakera, Qonto, Bolt, Spotify, Toggl, Doist
+🟡 8 target(s) live but empty: Aleph Alpha, Qonto, Forto, Lakera, Bolt, Spotify, Toggl, Doist
 
 → Run /career-ops pipeline to evaluate new offers.
 → Share results and get help: https://discord.gg/8pRpHETxa4
